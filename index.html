@@ -17,9 +17,22 @@
                 </ul>
             </nav>
             <div class="header-icons">
-                <input type="text" placeholder="Search phones...">
-                <a href=""><i class="cart fa-solid fa-cart-shopping"></i></a>
-            </div>
+                <input type="text" placeholder="Search phones">
+                <div class="cart" tabindex="0">
+                    <i class="cart-icon fa-solid fa-cart-shopping"></i>
+                    <div class="notification"><h4>1</h4></div>
+                    <div class="cart-container" id="cart-container">
+                        <h2>Your Cart</h2>
+                        <ul class="cart-items" id="cart-items">
+                        
+                        </ul>
+                        <div class="cart-total">
+                            <p class="total-price">Total: $<span id="total-price">0</span></p>
+                            <button id="checkout-btn" class="checkout-btn">Checkout</button>
+                        </div><!-- cart-total -->
+                    </div><!-- cart-container -->
+                </div><!-- cart -->
+            </div><!-- header-icons -->
         </header>
         <section>
             <!-- Main Section -->
@@ -35,7 +48,7 @@
                     </div><!-- hero-img -->
                 </div><!-- hero -->
             </main>
-            <section>
+            <section id="all-product">
             <div class="card_grid_container">
                 <div class="card1 card">
                     <div class="card_container">
@@ -46,10 +59,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/iphone17promax.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/iphone17promax.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">iPhone 17 Pro Max</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -69,10 +82,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/iphone16_.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/iphone16_.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">iphone 16 pro</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -92,10 +105,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/iphone12.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/iphone12.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">iphone 12 pro max</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -115,10 +128,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Apple-iPhone-16-Pro-Max_Yoast-image-packshot-review-Recovered-Recovered.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Apple-iPhone-16-Pro-Max_Yoast-image-packshot-review-Recovered-Recovered.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">iphone 15 pro max</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -138,10 +151,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/iphone11promax.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/iphone11promax.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">iphone 11 pro max</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -161,10 +174,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/iphone13promax.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/iphone13promax.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">iphone 13 pro max</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -184,10 +197,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/iphonexsmax.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/iphonexsmax.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">iphone xs max</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -207,10 +220,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/samsung-galaxy-s25-ultra-titanium-gray.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/samsung-galaxy-s25-ultra-titanium-gray.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">samsung s25 ultra</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -230,10 +243,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Pixel-8-Pro.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Pixel-8-Pro.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Google Pixel 8 Pro</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -253,10 +266,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/rn-image_picker_lib_temp_dca88bc1-d5d6-4580-a849-6c32f3299f65_grande.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/rn-image_picker_lib_temp_dca88bc1-d5d6-4580-a849-6c32f3299f65_grande.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Google Pixel 7a</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -276,10 +289,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/D_NQ_NP_745758-MLA74505308113_022024-O.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/D_NQ_NP_745758-MLA74505308113_022024-O.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">OnePlus 12 Pro</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -299,10 +312,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/71lZB5ozymL._UF1000,1000_QL80_.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/71lZB5ozymL._UF1000,1000_QL80_.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Xiaomi 14 Ultra</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -322,10 +335,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Samsung-Galaxy-S23-Ultra.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Samsung-Galaxy-S23-Ultra.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Samsung S23 Ultra</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -345,10 +358,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Oppo-Find-X7-Pro.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Oppo-Find-X7-Pro.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Oppo Find X7 Pro</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -368,10 +381,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Vivo-X100-Pro.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Vivo-X100-Pro.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Vivo X100 Pro</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -391,10 +404,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Huawei-Mate-60-Pr.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Huawei-Mate-60-Pr.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Huawei Mate 60 Pro</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -414,10 +427,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Honor-Magic-6-Pro.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Honor-Magic-6-Pro.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Honor Magic 6 Pro</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -437,10 +450,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Sony-Xperia-1-V.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Sony-Xperia-1-V.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Sony Xperia 1 V</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -460,10 +473,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Motorola-Edge-40-Pro.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Motorola-Edge-40-Pro.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Motorola Edge 40 Pro</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -483,10 +496,10 @@
                         </div><!-- card_front -->
                         <div class="card_back">
                             <div class="back_content">
-                                <img src="images/Samsung-Galaxy-Z-Fold-6.jpg" alt="iPhone 17 Pro Max">
-                                <h3>iPhone 17 Pro Max</h3>
+                                <img class="item-image" src="images/Samsung-Galaxy-Z-Fold-6.jpg" alt="iPhone 17 Pro Max">
+                                <h3 class="item-name">Samsung Z Fold 6</h3>
                                 <p class="spec">A19 Bionic Chip | 6.9" Super Retina XDR | 48MP Triple Camera</p>
-                                <p class="price">$1199</p>
+                                <p class="price">$<span class="item-price">1199</span></p>
                                 <button class="add_to_cart">Add to Cart</button>
                             </div>
                         </div><!-- card_back -->
@@ -499,5 +512,6 @@
     
             </div><!-- card_grid_container -->
         </section>
+        <script src="js/script.js"></script>
     </body>
 </html>

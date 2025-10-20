@@ -5,6 +5,7 @@
 }
 body{
     background-color: rgba(255,255,255,0.5);
+    font-family: "Poppins", sans-serif;
 }
 
 header {
@@ -30,14 +31,68 @@ header {
 nav ul {
     display: flex;
     list-style: none;
-    gap: 30px;
+    column-gap: 15px;
 }
 
-nav a {
+nav ul li a {
     text-decoration: none;
     color: #333;
-    font-weight: 500;
+    display: block;
+    padding: 5px;
     transition: 0.3s;
+    position: relative;
+}
+
+nav li {
+  position: relative;
+}
+
+nav li::before,
+nav li::after {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 0;
+    bottom: 0;
+    transition: 0.3s;
+    background-color: #0078ff;
+}
+
+nav li::before {
+  left: 0;
+}
+
+nav li::after {
+  right: 0;
+}
+
+nav li:hover::before,
+nav li:hover::after {
+  height: 100%;
+}
+
+nav a::before,
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 1px;
+    left: 0;
+    transition: 0.3s;
+    background-color: #0078ff;
+}
+
+nav a::before {
+  top: 0;
+}
+
+nav a::after {
+  bottom: 0;
+}
+
+nav a:hover::before,
+nav a:hover::after {
+  width: 100%;
 }
 
 nav a:hover {
@@ -62,6 +117,8 @@ nav a:hover {
   width: 17px;
   height: 17px;
   border-radius: 50%;
+  font-weight: bold;
+  padding: 2px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -73,7 +130,6 @@ nav a:hover {
 .header-icons .cart .cart-icon,
 .header-icons .cart .notification {
     transition: transform 0.5s ease;
-
 }
 
 .header-icons .cart:hover .cart-icon {
@@ -194,22 +250,20 @@ nav a:hover {
 }
 /* HERO SECTION */
 .hero {
-    height: 100vh;
-    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 100px 80px;
+    padding: 0 80px;
     background: linear-gradient(120deg, #e3f2fd, #fff);
 }
 
 .hero-text {
-    max-width: 45%;
+    max-width: 50%;
 }
 
 .hero-text h1 {
     font-size: 2.8rem;
-    font-weight: bold;
+    font-weight: 700;
     line-height: 1.3;
 }
 
@@ -218,7 +272,7 @@ nav a:hover {
 }
 
 .hero-text p {
-    margin: 25px 0;
+    margin: 20px 0;
     font-size: 1.1rem;
     color: #555;
 }
@@ -248,18 +302,30 @@ nav a:hover {
     50% { transform: translateY(-10px); }
 }
 
-.hero-text {
-    max-width: 100%;
-}
-
-.hero-img img {
-    width: 250px;
-}
-
 /* ////////////////////////////////////////////////////////////////////////////////////// */
+.main-title {
+  margin: 50px auto 70px;
+  position: relative;
+  width: fit-content;
+  font-size: 32px;
+  color: #0078ff;
+}
+
+.main-title::before {
+  content: " ";
+  width: 40%;
+  height: 4px;
+  border-radius: 999px;
+  position: absolute;
+  top: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #0078ff;
+}
+
 .card_grid_container{
   width: 100%;
-  padding: 100px 7vh 60px; 
+  padding: 0 7vh 60px; 
   display: grid;
   perspective: 600px;
   grid-template-columns: repeat(4,1fr);
@@ -504,4 +570,90 @@ nav a:hover {
 .card20 .card_front{
   background: url(../images/Samsung-Galaxy-Z-Fold-6.jpg) no-repeat;
   background-size: 100% 100%;
+}
+
+/* //////////////////////////////////////////////////////////////////// */
+.footer {
+  background: #000;
+  margin: 50px 0 0;
+  padding: 60px 20px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer_container {
+  width: 90%;
+  display: grid;
+  grid-template-columns: 2fr repeat(3, 1fr);
+  gap: 40px;
+  margin: auto;
+}
+
+.footer_col h3 {
+  font-size: 21px;
+  margin-bottom: 20px;
+  color: #2196ff;
+}
+
+.footer_col p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #bbb;
+}
+
+.footer_col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer_col ul li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.footer_col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer_col ul li a:hover {
+  color: #2196ff;
+}
+
+.footer_col ul li i{
+  color: #2196ff;
+  margin-right: 6px;
+}
+
+.social_icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social_icons a {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #2196ff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: 0.3s;
+}
+
+.social_icons a:hover {
+  background: #2196ff;
+  color: #fff;
+}
+
+.footer_bottom {
+  border-top: 1px solid #222;
+  margin-top: 40px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 15px;
+  color: #999;
 }
